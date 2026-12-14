@@ -280,7 +280,7 @@ def battle(fighters):
 
     fight(player, opponent, mode)
     write_fighters(fighters)
-    print("Fight results successfully saved!")
+    print("Fight results successfully saved.")
     
 
       
