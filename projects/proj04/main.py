@@ -4,11 +4,15 @@
 import random
 import csv
 
+# save fighters to csv
+
 filename = "fighters.csv"
 def write_fighters(fighters):
     with open(filename, "w", newline="") as file:
         writer = csv.writer(file)
         writer.writerows(fighters)
+
+# load fighters from csv
 
 def read_fighters():
     fighters = []
@@ -27,11 +31,15 @@ def read_fighters():
             fighters.append(row)
     return fighters
 
+# welcome message
+
 def display_welcome():
     print()
     print("*" * 30)
     print("        FIGHT CLUB")
     print("*" * 30)
+
+# main menu
 
 def display_menu():
     print()
@@ -46,6 +54,7 @@ def display_menu():
     print("6 - Exit")
     print("-" * 30)
     print()
+# generate fighter stats
 
 def generate_fighter(name):
 
@@ -101,6 +110,9 @@ def generate_fighter(name):
 
     fighter = [name, fighter_type, hp, strength, speed, stamina, defense, wins, losses]
     return fighter
+
+# create and save new fighters
+
 def create_fighter(fighters):
     print()
     print("*" * 30)
